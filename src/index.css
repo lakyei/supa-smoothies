@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;800&family=VT323&display=swap');
+
+:root {
+  --primary: #12bca2;
+  --secondary: #6d15df;
+}
+h1,h2,h3 {
+  margin: 0;
+}
+
+body {
+  margin: 0;
+  color: #333;
+  font-family: 'Poppins';
+  background: #f2f2f2;
+}
+nav {
+  background: var(--primary);
+  padding: 10px 20px;
+  text-align: center;
+}
+nav a {
+  color: #f2f2f2;
+  margin: 10px;
+  display: inline-block;
+}
+nav h1 {
+  color: #fff;
+}
+.page {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+/* smoothie grid */
+.smoothie-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 40px;
+}
+.smoothie-card {
+  width: 100%;
+  padding: 20px;
+  background: #fff;
+  box-sizing: border-box;
+  border-radius: 12px;
+  position: relative;
+  box-shadow: 3px 3px 20px rgba(0,0,0,0.05);
+  transition: all 0.3s ease;
+  border: 1px solid #f2f2f2;
+}
+.smoothie-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 3px 3px 25px rgba(0,0,0,0.1);
+}
+.smoothie-card h3 {
+  color: var(--primary);
+  margin-bottom: 10px;
+  font-size: 1.2em;
+}
+.smoothie-card p {
+  color: #555;
+  font-size: 0.9em;
+  margin-top: 0;
+  line-height: 1.6em;
+}
+.smoothie-card .rating {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: var(--secondary);
+  color: #fff;
+  border-radius: 8px;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+}
+.smoothie-card .rating p {
+  margin: 0;
+  color: #fff;
+}
+.smoothie-card .button {
+  text-align: right;
+  margin-top: 20px;
+}
+.smoothie-card .button i {
+  color: #bbb;
+  font-size: 1.4em;
+  background: #eee;
+  border-radius: 50%;
+  padding: 6px;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: color 0.2s; 
+}
+.smoothie-card .button i:hover {
+  color: var(--primary);
+}
+
+/* forms */
+form {
+  background: #fff;
+  padding: 20px;
+  max-width: 480px;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+form input, form textarea {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fafafa;
+  margin: 10px 0 20px 0;
+  outline: none;
+}
+form input:focus, form textarea:focus {
+  border: 1px solid var(--primary);
+  background: #fff;
+}
+form label {
+  font-size: 0.9em;
+  color: #555;
+}
+form button {
+  background: var(--primary);
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-family: "Poppins";
+  cursor: pointer;
+  transition: all 0.3s;
+}
+form button:hover {
+  background: #0ea68d;
+  transform: translateY(-2px);
+}
+.error {
+  color: #e7195a;
+  border: 1px solid #e7195a;
+  padding: 10px;
+  background: #ffeff5;
+  border-radius: 4px;
+  margin-top: 20px;
+}
+
+/* order-by buttons */
+.order-by {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+.order-by p {
+  margin: 0;
+  color: #555;
+  font-weight: 600;
+}
+.order-by button {
+  background: white;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-family: "Poppins";
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.order-by button:hover {
+  background: var(--primary);
+  color: white;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+}
+.order-by button.active {
+  background: var(--primary);
+  color: #fff;
+}
